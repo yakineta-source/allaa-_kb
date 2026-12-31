@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>يقين و آلاء</title>
+  <style>
+    :root {
+      --bg: #2b0912;
+      --card: #3d0d1a;
+      --gold: #e5be6b;
+      --cream: #fbf3e4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #541224, var(--bg));
+      color: var(--cream);
+      padding: 18px;
+    }
+    .wrap { max-width: 520px; margin: 0 auto; display: grid; gap: 16px; }
+    .page {
+      background: var(--card);
+      border: 1px solid rgba(229, 190, 107, 0.45);
+      border-radius: 20px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    h1, h2 { color: var(--gold); margin: 0 0 10px; }
+    p { margin: 0 0 14px; line-height: 1.8; }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #f0d28a, var(--gold));
+      color: #2b0912;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 999px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 14px 0;
+    }
+    .slot {
+      border: 1px dashed rgba(229, 190, 107, 0.65);
+      border-radius: 12px;
+      padding: 28px 8px;
+      font-size: 13px;
+      color: var(--gold);
+    }
+    .sig { color: var(--gold); font-weight: 600; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="page">
+      <p>إهداء خاص من أعماق القلب</p>
+      <h1>يقين و آلاء</h1>
+      <p>إلى آلاء — بكل حب من يقين ❤️</p>
+      <a class="btn" href="#msg">افتحي الرسالة ✉️</a>
+    </section>
+
+    <section class="page" id="msg">
+      <h2>إلى آلاء</h2>
+      <p>آلاء، أنتِ نَفَس حياتي والوحيدة اللي يحبها قلبي. في كل ثانية أدعي ربي يجمعني بك في الحلال ونكون سندك وعمرك كامل.</p>
+      <div class="sig">يقين</div>
+    </section>
+
+    <section class="page">
+      <h2>ذكرياتنا</h2>
+      <p>صور صغيرة تبقى في القلب قبل العين</p>
+      <div class="grid">
+        <div class="slot">صورة 1</div>
+        <div class="slot">صورة 2</div>
+        <div class="slot">صورة 3</div>
+        <div class="slot">صورة 4</div>
+      </div>
+      <div class="sig">يقين &amp; آلاء</div>
+    </section>
+
+    <section class="page">
+      <h2>عيونك شفتها</h2>
+      <p>رامي صبري — كل ما نسمعها نتخايلك قدامي</p>
+      <a class="btn" href="https://www.youtube.com/results?search_query=%D8%B1%D8%A7%D9%85%D9%8A+%D8%B5%D8%A8%D8%B1%D9%8A+%D8%B9%D9%8A%D9%88%D9%86%D9%83+%D8%B4%D9%81%D8%AA%D9%87%D8%A7" target="_blank" rel="noopener">اسمعي الأغنية 🎵</a>
+    </section>
+
+    <section class="page">
+      <h2>وعد من يقين</h2>
+      <p>مهما طال الطريق أو تغيرت الأيام، راح نبقى معاك وندعي ربي يكتبنا لبعض في الحلال.</p>
+      <div class="sig">إلى الأبد — يقين &amp; آلاء</div>
+    </section>
+  </main>
+</body>
+</html>
